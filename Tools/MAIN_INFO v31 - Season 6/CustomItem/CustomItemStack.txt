@@ -1,0 +1,14 @@
+//Index   MaxStack   ShowNumber CanSplit   Comment
+2055      255        0		0           //Bolt
+2063      255        0		0           //Arrow
+//6688      20         0          0           //Splinter of Armor (Commented to works the original MIX)
+//6689      20         0          0           //Bless of Guardian (Commented to works the original MIX)
+//6690      10         0          0           //Claw of Beast (Commented to works the original MIX)
+7168      255        1          0           //Apple
+7169      255        1          0           //Small Healing Potion
+7170      255        1          0           //Healing Potion
+7171      255        1          0           //Large Healing Potion
+7172      255        1          0           //Small Mana Potion
+7173      255        1          0           //Mana Potion
+7174      255        1          0           //Large Mana Potion
+end

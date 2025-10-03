@@ -1,0 +1,108 @@
+22:34:43 [ServerInfo] CashShop loaded successfully
+22:34:43 [ServerInfo] ChaosMix loaded successfully
+22:34:43 [ServerInfo] Character loaded successfully
+22:34:43 [ServerInfo] Custom loaded successfully
+22:34:43 [ServerInfo] Command loaded successfully
+22:34:44 [ServerInfo] Common loaded successfully
+22:34:44 [ServerInfo] Effect loaded successfully
+22:34:44 [ServerInfo] Event loaded successfully
+22:34:44 [ServerInfo] EventItemBag loaded successfully
+22:34:44 [ServerInfo] Hack loaded successfully
+22:34:44 [ServerInfo] Item loaded successfully
+22:34:44 [ServerInfo] Message loaded successfully
+22:34:44 [ServerInfo] Map loaded successfully
+22:34:44 [ServerInfo] Terrain loaded successfully
+22:34:44 [ServerInfo] Monster loaded successfully
+22:34:44 [ServerInfo] Move loaded successfully
+22:34:44 [ServerInfo] Quest loaded successfully
+22:34:44 [ServerInfo] Shop loaded successfully
+22:34:44 [ServerInfo] Skill loaded successfully
+22:34:44 [ServerInfo] Util loaded successfully
+22:34:44 [ReadBotInfo] BotSystem loaded successfully
+22:34:44 [MonsterSetBase] Incorrect Monster Position: (Monster: 8, Map: 1, X: 51, Y: 122)
+22:34:44 [MonsterSetBase] Incorrect Monster Position: (Monster: 11, Map: 1, X: 197, Y: 114)
+22:34:44 [MonsterSetBase] Incorrect Monster Position: (Monster: 13, Map: 1, X: 116, Y: 18)
+22:34:44 [MonsterSetBase] Incorrect Monster Position: (Monster: 16, Map: 1, X: 243, Y: 7)
+22:34:44 [MonsterSetBase] Incorrect Monster Position: (Monster: 20, Map: 2, X: 183, Y: 167)
+22:34:44 [MonsterSetBase] Incorrect Monster Position: (Monster: 47, Map: 7, X: 218, Y: 45)
+22:34:44 [MonsterSetBase] Incorrect Monster Position: (Monster: 305, Map: 33, X: 81, Y: 120)
+22:34:44 [MonsterSetBase] Incorrect Monster Position: (Monster: 148, Map: 24, X: 91, Y: 4)
+22:34:44 [MonsterSetBase] Incorrect Monster Position: (Monster: 272, Map: 29, X: 90, Y: 4)
+22:34:44 [MonsterSetBase] Incorrect Monster Position: (Monster: 332, Map: 36, X: 91, Y: 4)
+22:36:18 [ServerInfo] Custom Attack offline restored successfully
+22:36:18 [ServerInfo] Custom Store offline restored successfully
+22:36:22 [Obj][11000] AddClient (192.168.0.104)
+22:36:23 [Obj][11000] AddAccount (louismk)
+22:36:25 [Obj][11000] LogInCharacter (LuisADM)
+22:37:48 [ServerInfo] CashShop loaded successfully
+22:37:48 [ServerInfo] ChaosMix loaded successfully
+22:37:48 [ServerInfo] Character loaded successfully
+22:37:48 [ServerInfo] Custom loaded successfully
+22:37:48 [ServerInfo] Command loaded successfully
+22:37:48 [ServerInfo] Common loaded successfully
+22:37:48 [ServerInfo] Effect loaded successfully
+22:37:48 [ServerInfo] Event loaded successfully
+22:37:48 [ServerInfo] EventItemBag loaded successfully
+22:37:48 [ServerInfo] Hack loaded successfully
+22:37:48 [ServerInfo] Item loaded successfully
+22:37:48 [ServerInfo] Message loaded successfully
+22:37:48 [ServerInfo] Map loaded successfully
+22:37:48 [ServerInfo] Terrain loaded successfully
+22:37:48 [ServerInfo] Monster loaded successfully
+22:37:48 [ServerInfo] Move loaded successfully
+22:37:48 [ServerInfo] Quest loaded successfully
+22:37:48 [ServerInfo] Shop loaded successfully
+22:37:48 [ServerInfo] Skill loaded successfully
+22:37:48 [ServerInfo] Util loaded successfully
+22:37:48 [ReadBotInfo] BotSystem loaded successfully
+22:37:48 [MonsterSetBase] Incorrect Monster Position: (Monster: 8, Map: 1, X: 49, Y: 122)
+22:37:48 [MonsterSetBase] Incorrect Monster Position: (Monster: 20, Map: 2, X: 242, Y: 206)
+22:37:48 [MonsterSetBase] Incorrect Monster Position: (Monster: 39, Map: 4, X: 201, Y: 245)
+22:37:48 [MonsterSetBase] Incorrect Monster Position: (Monster: 47, Map: 7, X: 216, Y: 46)
+22:37:48 [MonsterSetBase] Incorrect Monster Position: (Monster: 359, Map: 38, X: 155, Y: 76)
+22:37:48 [MonsterSetBase] Incorrect Monster Position: (Monster: 358, Map: 38, X: 161, Y: 80)
+22:37:48 [MonsterSetBase] Incorrect Monster Position: (Monster: 557, Map: 56, X: 143, Y: 21)
+22:37:48 [MonsterSetBase] Incorrect Monster Position: (Monster: 186, Map: 26, X: 67, Y: 7)
+22:37:48 [MonsterSetBase] Incorrect Monster Position: (Monster: 193, Map: 27, X: 62, Y: 7)
+22:37:48 [ServerInfo] Custom Attack offline restored successfully
+22:37:48 [ServerInfo] Custom Store offline restored successfully
+22:37:58 [Obj][11000] AddClient (192.168.0.104)
+22:37:59 [Obj][11000] AddAccount (louismk)
+22:38:00 [Obj][11000] LogInCharacter (LouisSM)
+22:38:18 [Obj][11000] LogOutCharacter (LouisSM)
+22:38:19 [Obj][11000] LogInCharacter (LuisADM)
+22:41:27 [ServerInfo] CashShop loaded successfully
+22:41:27 [ServerInfo] ChaosMix loaded successfully
+22:41:27 [ServerInfo] Character loaded successfully
+22:41:27 [ServerInfo] Custom loaded successfully
+22:41:27 [ServerInfo] Command loaded successfully
+22:41:27 [ServerInfo] Common loaded successfully
+22:41:27 [ServerInfo] Effect loaded successfully
+22:41:27 [ServerInfo] Event loaded successfully
+22:41:27 [ServerInfo] EventItemBag loaded successfully
+22:41:27 [ServerInfo] Hack loaded successfully
+22:41:27 [ServerInfo] Item loaded successfully
+22:41:27 [ServerInfo] Message loaded successfully
+22:41:27 [ServerInfo] Map loaded successfully
+22:41:27 [ServerInfo] Terrain loaded successfully
+22:41:27 [ServerInfo] Monster loaded successfully
+22:41:27 [ServerInfo] Move loaded successfully
+22:41:27 [ServerInfo] Quest loaded successfully
+22:41:27 [ServerInfo] Shop loaded successfully
+22:41:27 [ServerInfo] Skill loaded successfully
+22:41:27 [ServerInfo] Util loaded successfully
+22:41:27 [ReadBotInfo] BotSystem loaded successfully
+22:41:27 [MonsterSetBase] Incorrect Monster Position: (Monster: 8, Map: 1, X: 50, Y: 124)
+22:41:27 [MonsterSetBase] Incorrect Monster Position: (Monster: 11, Map: 1, X: 242, Y: 7)
+22:41:27 [MonsterSetBase] Incorrect Monster Position: (Monster: 20, Map: 2, X: 239, Y: 205)
+22:41:27 [MonsterSetBase] Incorrect Monster Position: (Monster: 40, Map: 4, X: 24, Y: 7)
+22:41:27 [MonsterSetBase] Incorrect Monster Position: (Monster: 105, Map: 38, X: 152, Y: 76)
+22:41:27 [MonsterSetBase] Incorrect Monster Position: (Monster: 185, Map: 26, X: 58, Y: 7)
+22:41:27 [ServerInfo] Custom Attack offline restored successfully
+22:41:27 [ServerInfo] Custom Store offline restored successfully
+22:41:36 [Obj][11000] AddClient (192.168.0.104)
+22:41:37 [Obj][11000] AddAccount (louismk)
+22:41:38 [Obj][11000] LogInCharacter (LuisADM)
+22:42:23 [Obj][11000] LogOutCharacter (LuisADM)
+22:42:23 [Obj][11000] DelAccount (louismk)
+22:42:23 [Obj][11000] DelClient (192.168.0.104)

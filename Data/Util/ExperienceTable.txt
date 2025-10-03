@@ -1,0 +1,7 @@
+//MinLevel   MaxLevel   MinMasterLevel   MaxMasterLevel   MinReset   MaxReset   MinMasterReset   MaxMasterReset   ExperienceRate
+1           200        *                *                0          *          *                *                100   // 300x
+201         400        *                *                0          *          *                *                 70   // 210x
+401         600        *                *                0          *          *                *                 40   // 120x
+601         1000       *                *                0          *          *                *                 20   // 60x
+
+end

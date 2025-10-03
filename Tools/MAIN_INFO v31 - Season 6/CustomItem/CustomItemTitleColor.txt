@@ -1,0 +1,16 @@
+// Tooltip Item Title Color
+// No BackGround: -1 -1 -1
+// Color: 0 - 255
+// Max 400 total
+0
+//	ItemMinIndex   ItemMaxIndex ItemLevel   ColorR   ColorG   ColorB    BGColorR   BGColorG   BGColorB   BoderColorR   BorderColorG   BorderColorB 
+
+end
+
+// Drop Item Title Color
+// No BackGround: -1 -1 -1
+// Color: 0 - 255
+1 
+//	ItemMinIndex   ItemMaxIndex ItemLevel   ColorR   ColorG   ColorB    BGColorR   BGColorG   BGColorB  TitleBold
+
+end

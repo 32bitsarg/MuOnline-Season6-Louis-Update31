@@ -1,0 +1,32 @@
+00:15:37 [SocketManager] Server started at port [55970]
+00:15:49 [ServerManager][0] AddServer (127.0.0.1)
+00:15:49 [ServerManager][0] ServerInfo (MuEMU) (55901) (0)
+00:15:51 [ServerManager][1] AddServer (127.0.0.1)
+00:15:51 [ServerManager][1] ServerInfo (MuEMU_CS) (55919) (19)
+00:24:54 [SocketManager] Server started at port [55970]
+00:25:01 [ServerManager][0] AddServer (127.0.0.1)
+00:25:01 [ServerManager][0] ServerInfo (MuEMU) (55901) (0)
+00:25:02 [ServerManager][1] AddServer (127.0.0.1)
+00:25:02 [ServerManager][1] ServerInfo (MuEMU_CS) (55919) (19)
+02:27:02 EXEC WZ_GetAccountLevel 'louismk'
+02:27:02 [QueryManager] State (01000), Diagnostic: [Microsoft][ODBC SQL Server Driver][Shared Memory]ConnectionWrite (WrapperWrite()).
+02:27:02 [QueryManager] State (08S01), Diagnostic: [Microsoft][ODBC SQL Server Driver][Shared Memory]Error general de red. Consulte la documentación de la red.
+02:51:03 [SocketManager] Server started at port [55970]
+02:51:10 [ServerManager][0] AddServer (127.0.0.1)
+02:51:10 [ServerManager][0] ServerInfo (MuEMU) (55901) (0)
+02:51:11 [ServerManager][1] AddServer (127.0.0.1)
+02:51:11 [ServerManager][1] ServerInfo (MuEMU_CS) (55919) (19)
+09:36:07 [SocketManager] Server started at port [55970]
+09:36:15 [ServerManager][0] AddServer (127.0.0.1)
+09:36:15 [ServerManager][0] ServerInfo (MuEMU) (55901) (0)
+09:36:17 [ServerManager][1] AddServer (127.0.0.1)
+09:36:17 [ServerManager][1] ServerInfo (MuEMU_CS) (55919) (19)
+10:37:15 [ServerManager][0] DelServer (127.0.0.1)
+10:37:35 [ServerManager][0] AddServer (127.0.0.1)
+10:37:35 [ServerManager][0] ServerInfo (MuEMU) (55901) (0)
+13:15:17 [AccountInfo] Account create (Account: Hid33n, password: 15492102Hh)
+19:46:49 [SocketManager] Server started at port [55970]
+19:46:57 [ServerManager][0] AddServer (127.0.0.1)
+19:46:57 [ServerManager][0] ServerInfo (MuEMU) (55901) (0)
+19:46:59 [ServerManager][1] AddServer (127.0.0.1)
+19:46:59 [ServerManager][1] ServerInfo (MuEMU_CS) (55919) (19)

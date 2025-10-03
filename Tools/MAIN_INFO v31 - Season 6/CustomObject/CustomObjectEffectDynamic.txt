@@ -1,0 +1,6 @@
+//ItemIndex   	EffectIndex	EffectValue   EffectLevel	ColorR	ColorG	ColorB	Type	Size   CSide
+//  10000         32077         	1             0             	2.5     0.5     0.5     9.0	0.5	0.0
+//  10001         32077         	1             0             	2.5     0.5     0.5     9.0	0.5	0.0
+ // 10016         32077         	1             0             	2.5     0.5     0.5     9.0	0.5	0.0
+
+end

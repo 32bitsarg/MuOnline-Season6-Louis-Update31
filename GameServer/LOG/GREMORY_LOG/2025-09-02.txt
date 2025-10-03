@@ -1,0 +1,54 @@
+00:15:44 [GREMORY LOG] Start
+00:25:01 [GREMORY LOG] Start
+01:03:19 [Gremory Case] (louismk)(LuisADM) ADD ITEM ItemIndex: 6159, ItemLevel: 0, ItemOption1: 0, ItemOption2: 0, ItemOption3: 0, ItemNewOption: 0, ItemSetOption: 0, ItemHarmonyOption: 0, ItemOptionEx: 0, ItemSocketOption: 255, 255, 255, 255, 255, ItemDuration: 0
+01:03:19 [Gremory Case] (louismk)(LuisADM) ADD ITEM ItemIndex: 6159, ItemLevel: 0, ItemOption1: 0, ItemOption2: 0, ItemOption3: 0, ItemNewOption: 0, ItemSetOption: 0, ItemHarmonyOption: 0, ItemOptionEx: 0, ItemSocketOption: 255, 255, 255, 255, 255, ItemDuration: 0
+01:03:19 [Gremory Case] (louismk)(LuisADM) ADD ITEM ItemIndex: 7182, ItemLevel: 0, ItemOption1: 0, ItemOption2: 0, ItemOption3: 0, ItemNewOption: 0, ItemSetOption: 0, ItemHarmonyOption: 0, ItemOptionEx: 0, ItemSocketOption: 255, 255, 255, 255, 255, ItemDuration: 0
+01:03:19 [Gremory Case] (louismk)(LuisADM) ADD ITEM OK
+01:03:19 [Gremory Case] (louismk)(LuisADM) ADD ITEM OK
+01:03:19 [Gremory Case] (louismk)(LuisADM) ADD ITEM OK
+02:04:58 [Gremory Case] (louismk)(LuisADM) ADD ITEM ItemIndex: 7196, ItemLevel: 7, ItemOption1: 0, ItemOption2: 0, ItemOption3: 0, ItemNewOption: 0, ItemSetOption: 0, ItemHarmonyOption: 0, ItemOptionEx: 0, ItemSocketOption: 255, 255, 255, 255, 255, ItemDuration: 0
+02:04:58 [Gremory Case] (louismk)(LuisADM) ADD ITEM ItemIndex: 6674, ItemLevel: 7, ItemOption1: 0, ItemOption2: 0, ItemOption3: 0, ItemNewOption: 0, ItemSetOption: 0, ItemHarmonyOption: 0, ItemOptionEx: 0, ItemSocketOption: 255, 255, 255, 255, 255, ItemDuration: 0
+02:04:58 [Gremory Case] (louismk)(LuisADM) ADD ITEM ItemIndex: 7182, ItemLevel: 0, ItemOption1: 0, ItemOption2: 0, ItemOption3: 0, ItemNewOption: 0, ItemSetOption: 0, ItemHarmonyOption: 0, ItemOptionEx: 0, ItemSocketOption: 255, 255, 255, 255, 255, ItemDuration: 0
+02:04:58 [Gremory Case] (louismk)(LuisADM) ADD ITEM OK
+02:04:58 [Gremory Case] (louismk)(LuisADM) ADD ITEM OK
+02:04:58 [Gremory Case] (louismk)(LuisADM) ADD ITEM OK
+02:51:05 [GREMORY LOG] Start
+09:36:10 [GREMORY LOG] Start
+10:29:34 [Gremory Case] (louismk)(LuisADM) ADD ITEM ItemIndex: 6674, ItemLevel: 7, ItemOption1: 0, ItemOption2: 0, ItemOption3: 0, ItemNewOption: 0, ItemSetOption: 0, ItemHarmonyOption: 0, ItemOptionEx: 0, ItemSocketOption: 255, 255, 255, 255, 255, ItemDuration: 0
+10:29:34 [Gremory Case] (louismk)(LuisADM) ADD ITEM ItemIndex: 7190, ItemLevel: 0, ItemOption1: 0, ItemOption2: 0, ItemOption3: 0, ItemNewOption: 0, ItemSetOption: 0, ItemHarmonyOption: 0, ItemOptionEx: 0, ItemSocketOption: 255, 255, 255, 255, 255, ItemDuration: 0
+10:29:34 [Gremory Case] (louismk)(LuisADM) ADD ITEM ItemIndex: 7187, ItemLevel: 6, ItemOption1: 0, ItemOption2: 0, ItemOption3: 0, ItemNewOption: 0, ItemSetOption: 0, ItemHarmonyOption: 0, ItemOptionEx: 0, ItemSocketOption: 255, 255, 255, 255, 255, ItemDuration: 0
+10:29:34 [Gremory Case] (louismk)(LuisADM) ADD ITEM OK
+10:29:34 [Gremory Case] (louismk)(LuisADM) ADD ITEM OK
+10:29:34 [Gremory Case] (louismk)(LuisADM) ADD ITEM OK
+10:37:35 [GREMORY LOG] Start
+10:54:55 [Gremory Case] (louismk)(LuisADM) ADD ITEM ItemIndex: 7196, ItemLevel: 7, ItemOption1: 0, ItemOption2: 0, ItemOption3: 0, ItemNewOption: 0, ItemSetOption: 0, ItemHarmonyOption: 0, ItemOptionEx: 0, ItemSocketOption: 255, 255, 255, 255, 255, ItemDuration: 0
+10:54:55 [Gremory Case] (louismk)(LuisADM) ADD ITEM ItemIndex: 7187, ItemLevel: 6, ItemOption1: 0, ItemOption2: 0, ItemOption3: 0, ItemNewOption: 0, ItemSetOption: 0, ItemHarmonyOption: 0, ItemOptionEx: 0, ItemSocketOption: 255, 255, 255, 255, 255, ItemDuration: 0
+10:54:55 [Gremory Case] (louismk)(LuisADM) ADD ITEM ItemIndex: 7196, ItemLevel: 7, ItemOption1: 0, ItemOption2: 0, ItemOption3: 0, ItemNewOption: 0, ItemSetOption: 0, ItemHarmonyOption: 0, ItemOptionEx: 0, ItemSocketOption: 255, 255, 255, 255, 255, ItemDuration: 0
+10:54:55 [Gremory Case] (louismk)(LuisADM) ADD ITEM OK
+10:54:55 [Gremory Case] (louismk)(LuisADM) ADD ITEM OK
+10:54:55 [Gremory Case] (louismk)(LuisADM) ADD ITEM OK
+11:56:07 [Gremory Case] (louismk)(LuisADM) ADD ITEM ItemIndex: 7182, ItemLevel: 0, ItemOption1: 0, ItemOption2: 0, ItemOption3: 0, ItemNewOption: 0, ItemSetOption: 0, ItemHarmonyOption: 0, ItemOptionEx: 0, ItemSocketOption: 255, 255, 255, 255, 255, ItemDuration: 0
+11:56:07 [Gremory Case] (louismk)(LuisADM) ADD ITEM ItemIndex: 7182, ItemLevel: 0, ItemOption1: 0, ItemOption2: 0, ItemOption3: 0, ItemNewOption: 0, ItemSetOption: 0, ItemHarmonyOption: 0, ItemOptionEx: 0, ItemSocketOption: 255, 255, 255, 255, 255, ItemDuration: 0
+11:56:07 [Gremory Case] (louismk)(LuisADM) ADD ITEM OK
+11:56:07 [Gremory Case] (louismk)(LuisADM) ADD ITEM ItemIndex: 7187, ItemLevel: 6, ItemOption1: 0, ItemOption2: 0, ItemOption3: 0, ItemNewOption: 0, ItemSetOption: 0, ItemHarmonyOption: 0, ItemOptionEx: 0, ItemSocketOption: 255, 255, 255, 255, 255, ItemDuration: 0
+11:56:07 [Gremory Case] (louismk)(LuisADM) ADD ITEM OK
+11:56:07 [Gremory Case] (louismk)(LuisADM) ADD ITEM OK
+12:34:11 [Gremory Case] (louismk)(LuisADM) ADD ITEM ItemIndex: 2561, ItemLevel: 0, ItemOption1: 0, ItemOption2: 1, ItemOption3: 1, ItemNewOption: 1, ItemSetOption: 0, ItemHarmonyOption: 0, ItemOptionEx: 0, ItemSocketOption: 255, 255, 255, 255, 255, ItemDuration: 0
+12:34:11 [Gremory Case] (louismk)(LuisADM) ADD ITEM OK
+12:34:17 [Gremory Case] (louismk)(LuisADM) ADD ITEM ItemIndex: 3589, ItemLevel: 0, ItemOption1: 0, ItemOption2: 1, ItemOption3: 1, ItemNewOption: 32, ItemSetOption: 0, ItemHarmonyOption: 0, ItemOptionEx: 0, ItemSocketOption: 255, 255, 255, 255, 255, ItemDuration: 0
+12:34:17 [Gremory Case] (louismk)(LuisADM) ADD ITEM OK
+12:34:21 [Gremory Case] (louismk)(LuisADM) ADD ITEM ItemIndex: 4613, ItemLevel: 0, ItemOption1: 0, ItemOption2: 1, ItemOption3: 1, ItemNewOption: 8, ItemSetOption: 0, ItemHarmonyOption: 0, ItemOptionEx: 0, ItemSocketOption: 255, 255, 255, 255, 255, ItemDuration: 0
+12:34:21 [Gremory Case] (louismk)(LuisADM) ADD ITEM OK
+12:56:07 [Gremory Case] (louismk)(LuisADM) ADD ITEM ItemIndex: 7182, ItemLevel: 0, ItemOption1: 0, ItemOption2: 0, ItemOption3: 0, ItemNewOption: 0, ItemSetOption: 0, ItemHarmonyOption: 0, ItemOptionEx: 0, ItemSocketOption: 255, 255, 255, 255, 255, ItemDuration: 0
+12:56:07 [Gremory Case] (louismk)(LuisADM) ADD ITEM ItemIndex: 7182, ItemLevel: 0, ItemOption1: 0, ItemOption2: 0, ItemOption3: 0, ItemNewOption: 0, ItemSetOption: 0, ItemHarmonyOption: 0, ItemOptionEx: 0, ItemSocketOption: 255, 255, 255, 255, 255, ItemDuration: 0
+12:56:07 [Gremory Case] (louismk)(LuisADM) ADD ITEM ItemIndex: 7190, ItemLevel: 0, ItemOption1: 0, ItemOption2: 0, ItemOption3: 0, ItemNewOption: 0, ItemSetOption: 0, ItemHarmonyOption: 0, ItemOptionEx: 0, ItemSocketOption: 255, 255, 255, 255, 255, ItemDuration: 0
+12:56:07 [Gremory Case] (louismk)(LuisADM) ADD ITEM OK
+12:56:07 [Gremory Case] (louismk)(LuisADM) ADD ITEM OK
+12:56:07 [Gremory Case] (louismk)(LuisADM) ADD ITEM OK
+14:31:08 [Gremory Case] (Hid33n)(Hid33n) ADD ITEM ItemIndex: 6159, ItemLevel: 0, ItemOption1: 0, ItemOption2: 0, ItemOption3: 0, ItemNewOption: 0, ItemSetOption: 0, ItemHarmonyOption: 0, ItemOptionEx: 0, ItemSocketOption: 255, 255, 255, 255, 255, ItemDuration: 0
+14:31:08 [Gremory Case] (Hid33n)(Hid33n) ADD ITEM ItemIndex: 6707, ItemLevel: 5, ItemOption1: 0, ItemOption2: 0, ItemOption3: 0, ItemNewOption: 0, ItemSetOption: 0, ItemHarmonyOption: 0, ItemOptionEx: 0, ItemSocketOption: 255, 255, 255, 255, 255, ItemDuration: 0
+14:31:08 [Gremory Case] (Hid33n)(Hid33n) ADD ITEM ItemIndex: 7212, ItemLevel: 0, ItemOption1: 0, ItemOption2: 0, ItemOption3: 0, ItemNewOption: 0, ItemSetOption: 0, ItemHarmonyOption: 0, ItemOptionEx: 0, ItemSocketOption: 255, 255, 255, 255, 255, ItemDuration: 0
+14:31:08 [Gremory Case] (Hid33n)(Hid33n) ADD ITEM OK
+14:31:08 [Gremory Case] (Hid33n)(Hid33n) ADD ITEM OK
+14:31:08 [Gremory Case] (Hid33n)(Hid33n) ADD ITEM OK
+19:46:52 [GREMORY LOG] Start

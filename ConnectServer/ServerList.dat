@@ -1,0 +1,5 @@
+//ServerCode   ServerName         ServerAddress      ServerPort       ServerType
+0              "GameServer"       "26.109.91.180"        55901            "SHOW"
+1              "GameServer2"       "26.109.91.180"       55902            "SHOW"
+19             "GameServerCS"     "26.109.91.180"        55919            "HIDE"
+end

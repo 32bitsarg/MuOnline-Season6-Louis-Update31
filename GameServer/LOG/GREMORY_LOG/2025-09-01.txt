@@ -1,0 +1,22 @@
+14:24:39 [GREMORY LOG] Start
+14:28:05 [GREMORY LOG] Start
+14:34:22 [GREMORY LOG] Start
+15:24:33 [Gremory Case] (louismk)(LuisADM) ADD ITEM ItemIndex: 7190, ItemLevel: 0, ItemOption1: 0, ItemOption2: 0, ItemOption3: 0, ItemNewOption: 0, ItemSetOption: 0, ItemHarmonyOption: 0, ItemOptionEx: 0, ItemSocketOption: 255, 255, 255, 255, 255, ItemDuration: 0
+15:24:33 [Gremory Case] (louismk)(LuisADM) ADD ITEM OK
+16:10:19 [Gremory Case] (louismk)(KmmR) ADD ITEM ItemIndex: 6159, ItemLevel: 0, ItemOption1: 0, ItemOption2: 0, ItemOption3: 0, ItemNewOption: 0, ItemSetOption: 0, ItemHarmonyOption: 0, ItemOptionEx: 0, ItemSocketOption: 255, 255, 255, 255, 255, ItemDuration: 0
+16:10:19 [Gremory Case] (louismk)(KmmR) ADD ITEM ItemIndex: 6707, ItemLevel: 6, ItemOption1: 0, ItemOption2: 0, ItemOption3: 0, ItemNewOption: 0, ItemSetOption: 0, ItemHarmonyOption: 0, ItemOptionEx: 0, ItemSocketOption: 255, 255, 255, 255, 255, ItemDuration: 0
+16:10:19 [Gremory Case] (louismk)(KmmR) ADD ITEM ItemIndex: 7182, ItemLevel: 0, ItemOption1: 0, ItemOption2: 0, ItemOption3: 0, ItemNewOption: 0, ItemSetOption: 0, ItemHarmonyOption: 0, ItemOptionEx: 0, ItemSocketOption: 255, 255, 255, 255, 255, ItemDuration: 0
+16:10:19 [Gremory Case] (louismk)(KmmR) ADD ITEM OK
+16:10:19 [Gremory Case] (louismk)(KmmR) ADD ITEM OK
+16:10:19 [Gremory Case] (louismk)(KmmR) ADD ITEM OK
+16:16:15 [Gremory Case] (louismk)(LouisSM) ADD ITEM ItemIndex: 7181, ItemLevel: 0, ItemOption1: 0, ItemOption2: 0, ItemOption3: 0, ItemNewOption: 0, ItemSetOption: 0, ItemHarmonyOption: 0, ItemOptionEx: 0, ItemSocketOption: 255, 255, 255, 255, 255, ItemDuration: 0
+16:16:15 [Gremory Case] (louismk)(LouisSM) ADD ITEM OK
+17:10:28 [Gremory Case] (louismk)(KmmR) ADD ITEM ItemIndex: 6707, ItemLevel: 5, ItemOption1: 0, ItemOption2: 0, ItemOption3: 0, ItemNewOption: 0, ItemSetOption: 0, ItemHarmonyOption: 0, ItemOptionEx: 0, ItemSocketOption: 255, 255, 255, 255, 255, ItemDuration: 0
+17:10:28 [Gremory Case] (louismk)(KmmR) ADD ITEM ItemIndex: 7196, ItemLevel: 7, ItemOption1: 0, ItemOption2: 0, ItemOption3: 0, ItemNewOption: 0, ItemSetOption: 0, ItemHarmonyOption: 0, ItemOptionEx: 0, ItemSocketOption: 255, 255, 255, 255, 255, ItemDuration: 0
+17:10:28 [Gremory Case] (louismk)(KmmR) ADD ITEM ItemIndex: 6674, ItemLevel: 8, ItemOption1: 0, ItemOption2: 0, ItemOption3: 0, ItemNewOption: 0, ItemSetOption: 0, ItemHarmonyOption: 0, ItemOptionEx: 0, ItemSocketOption: 255, 255, 255, 255, 255, ItemDuration: 0
+17:10:28 [Gremory Case] (louismk)(KmmR) ADD ITEM OK
+17:10:28 [Gremory Case] (louismk)(KmmR) ADD ITEM OK
+17:10:28 [Gremory Case] (louismk)(KmmR) ADD ITEM OK
+18:02:37 [GREMORY LOG] Start
+18:03:10 [GREMORY LOG] Start
+18:03:24 [GREMORY LOG] Start

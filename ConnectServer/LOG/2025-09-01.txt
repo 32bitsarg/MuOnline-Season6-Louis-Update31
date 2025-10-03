@@ -1,0 +1,9 @@
+14:24:21 [SocketManager] bind() failed with error: 10048
+14:27:54 [SocketManager] bind() failed with error: 10048
+14:34:11 [SocketManager] Server started at port [44405]
+14:34:11 [ServerList] ServerList loaded successfully
+14:34:17 [ServerList] JoinServer online
+14:34:25 [ServerList] GameServer online (GameServer) (0)
+14:34:26 [ServerList] GameServer online (GameServerCS) (19)
+18:02:30 [ServerList] GameServer offline (GameServer) (0)
+18:03:26 [ServerList] GameServer online (GameServer) (0)

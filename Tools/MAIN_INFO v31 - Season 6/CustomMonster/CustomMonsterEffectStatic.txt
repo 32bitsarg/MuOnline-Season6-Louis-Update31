@@ -1,0 +1,5 @@
+//MonsterIndex	EffectIndex   EffectValue   EffectLevel   ColorR   ColorG   ColorB   ColorSize   ColorMain   ColorSide
+
+//6857        32002         22            0              0.11     0.27     0.88       0.5         0.0         0.0
+//6857        32002         37            0              0.11     0.27     0.88       0.5         0.0         0.0
+end

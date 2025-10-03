@@ -1,0 +1,58 @@
+00:15:44 [EVENT LOG] Start
+00:25:01 [EVENT LOG] Start
+00:50:00 [Invasion Manager] Index(3) Boss Position (Map: 3 X: 200 Y: 85)
+00:54:00 [Auction Event Index 0] Started
+00:54:01 [Auction 0] Checking Data
+00:58:00 [Auction Event Index 1] Started
+01:00:00 [Invasion Manager] Index(8) Boss Position (Map: 56 X: 56 Y: 106)
+01:01:01 [Auction 0] Checking Data
+01:02:00 [Auction Event Index 2] Started
+01:05:01 [Auction 0] Checking Data
+01:10:00 [Auction Event Index 4] Started
+01:13:01 [Auction 0] Checking Data
+02:50:01 [Invasion Manager] Index(7) Boss Position (Map: 0 X: 162 Y: 61)
+02:51:05 [EVENT LOG] Start
+03:06:11 [ MarlonMove ] Map: 0, X: 137 Y: 87
+03:21:12 [ MarlonMove ] Map: 7, X: 17 Y: 25
+03:36:13 [ MarlonMove ] Map: 3, X: 169 Y: 89
+03:51:14 [ MarlonMove ] Map: 2, X: 198 Y: 47
+04:05:00 [Invasion Manager] Index(0) Boss Position (Map: 0 X: 138 Y: 192)
+04:06:15 [ MarlonMove ] Map: 0, X: 137 Y: 87
+04:21:16 [ MarlonMove ] Map: 2, X: 198 Y: 47
+04:25:00 [Invasion Manager] Index(2) Boss Position (Map: 57 X: 177 Y: 192)
+04:36:17 [ MarlonMove ] Map: 3, X: 169 Y: 89
+04:50:00 [Invasion Manager] Index(3) Boss Position (Map: 2 X: 161 Y: 19)
+04:51:18 [ MarlonMove ] Map: 2, X: 198 Y: 47
+05:00:00 [Invasion Manager] Index(8) Boss Position (Map: 56 X: 52 Y: 104)
+05:06:19 [ MarlonMove ] Map: 0, X: 137 Y: 87
+05:21:20 [ MarlonMove ] Map: 7, X: 17 Y: 25
+05:36:21 [ MarlonMove ] Map: 0, X: 137 Y: 87
+05:51:22 [ MarlonMove ] Map: 7, X: 17 Y: 25
+06:06:23 [ MarlonMove ] Map: 3, X: 169 Y: 89
+06:21:24 [ MarlonMove ] Map: 7, X: 17 Y: 25
+06:36:25 [ MarlonMove ] Map: 2, X: 198 Y: 47
+06:50:00 [Invasion Manager] Index(7) Boss Position (Map: 2 X: 158 Y: 21)
+06:51:26 [ MarlonMove ] Map: 7, X: 17 Y: 25
+07:06:27 [ MarlonMove ] Map: 2, X: 198 Y: 47
+07:21:28 [ MarlonMove ] Map: 3, X: 169 Y: 89
+07:36:29 [ MarlonMove ] Map: 0, X: 137 Y: 87
+07:51:30 [ MarlonMove ] Map: 2, X: 198 Y: 47
+08:05:00 [Invasion Manager] Index(0) Boss Position (Map: 0 X: 129 Y: 194)
+08:06:31 [ MarlonMove ] Map: 3, X: 169 Y: 89
+08:21:32 [ MarlonMove ] Map: 0, X: 137 Y: 87
+08:25:00 [Invasion Manager] Index(2) Boss Position (Map: 37 X: 38 Y: 54)
+08:36:33 [ MarlonMove ] Map: 2, X: 198 Y: 47
+08:50:00 [Invasion Manager] Index(3) Boss Position (Map: 0 X: 148 Y: 51)
+08:51:34 [ MarlonMove ] Map: 3, X: 169 Y: 89
+09:25:55 [Invasion Manager] Index(8) Boss Position (Map: 56 X: 55 Y: 108)
+09:36:10 [EVENT LOG] Start
+09:51:16 [ MarlonMove ] Map: 0, X: 137 Y: 87
+10:06:17 [ MarlonMove ] Map: 7, X: 17 Y: 25
+10:21:18 [ MarlonMove ] Map: 3, X: 169 Y: 89
+10:37:35 [EVENT LOG] Start
+10:50:00 [Invasion Manager] Index(7) Boss Position (Map: 2 X: 163 Y: 19)
+10:52:36 [ MarlonMove ] Map: 0, X: 137 Y: 87
+12:25:00 [Invasion Manager] Index(2) Boss Position (Map: 37 X: 114 Y: 233)
+12:50:00 [Invasion Manager] Index(3) Boss Position (Map: 3 X: 194 Y: 75)
+13:00:00 [Invasion Manager] Index(8) Boss Position (Map: 56 X: 50 Y: 113)
+19:46:52 [EVENT LOG] Start

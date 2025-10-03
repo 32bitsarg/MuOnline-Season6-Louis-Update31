@@ -1,0 +1,104 @@
+14:24:43 [ServerInfo] CashShop loaded successfully
+14:24:43 [ServerInfo] ChaosMix loaded successfully
+14:24:43 [ServerInfo] Character loaded successfully
+14:24:43 [ServerInfo] Custom loaded successfully
+14:24:43 [ServerInfo] Command loaded successfully
+14:24:43 [ServerInfo] Common loaded successfully
+14:24:43 [ServerInfo] Effect loaded successfully
+14:24:43 [ Crywolf ] State (0) -> NONE
+14:24:43 [ Crywolf ] SetState - StateInfo : Occupation/0, State/0
+14:24:44 [ServerInfo] Event loaded successfully
+14:24:45 [ServerInfo] EventItemBag loaded successfully
+14:24:45 [ServerInfo] Hack loaded successfully
+14:24:45 [ServerInfo] Item loaded successfully
+14:24:46 [ServerInfo] Message loaded successfully
+14:24:46 [ServerInfo] Map loaded successfully
+14:24:46 [ServerInfo] Terrain loaded successfully
+14:24:46 [ServerInfo] Monster loaded successfully
+14:24:46 [ServerInfo] Move loaded successfully
+14:24:46 [ServerInfo] Quest loaded successfully
+14:24:47 [ServerInfo] Shop loaded successfully
+14:24:47 [ServerInfo] Skill loaded successfully
+14:24:47 [ServerInfo] Util loaded successfully
+14:24:47 [ReadBotInfo] BotSystem loaded successfully
+14:24:47 [MonsterSetBase] Incorrect Monster Position: (Monster: 294, Map: 31, X: 13, Y: 41)
+14:24:47 [MonsterSetBase] Incorrect Monster Position: (Monster: 311, Map: 34, X: 170, Y: 76)
+14:24:47 [ServerInfo] Custom Attack offline restored successfully
+14:24:47 [ServerInfo] Custom Store offline restored successfully
+14:24:48 [CastleSiege] CCastleSiege::DataRequest() - REQUEST DATA FIRST
+14:24:48 [ Crywolf ][ ApplyDBInfo] OccupationState : 0
+14:24:48 [CastleSiege] CCastleSiege::LoadData() - Siege Start Date (2018-5-6)
+14:24:48 [CastleSiege] CCastleSiege::LoadData() - Siege Date (7-0-0)
+14:24:48 [CastleSiege] CCastleSiege::LoadData() - Siege End Date (2018-5-13(0:0:0))
+14:24:48 [CastleSiege] CCastleSiege::Init() - START
+14:24:48 [CastleSiege] CCastleSiege::Init() - CheckSync() == FALSE
+14:24:49 [ CRYWOLF ] SYNC Occupation: 0, State: 0
+14:28:06 [ServerInfo] CashShop loaded successfully
+14:28:06 [ServerInfo] ChaosMix loaded successfully
+14:28:06 [ServerInfo] Character loaded successfully
+14:28:06 [ServerInfo] Custom loaded successfully
+14:28:06 [ServerInfo] Command loaded successfully
+14:28:06 [ServerInfo] Common loaded successfully
+14:28:06 [ServerInfo] Effect loaded successfully
+14:28:06 [ Crywolf ] State (0) -> NONE
+14:28:06 [ Crywolf ] SetState - StateInfo : Occupation/0, State/0
+14:28:06 [ServerInfo] Event loaded successfully
+14:28:06 [ServerInfo] EventItemBag loaded successfully
+14:28:06 [ServerInfo] Hack loaded successfully
+14:28:06 [ServerInfo] Item loaded successfully
+14:28:06 [ServerInfo] Message loaded successfully
+14:28:06 [ServerInfo] Map loaded successfully
+14:28:06 [ServerInfo] Terrain loaded successfully
+14:28:06 [ServerInfo] Monster loaded successfully
+14:28:06 [ServerInfo] Move loaded successfully
+14:28:06 [ServerInfo] Quest loaded successfully
+14:28:06 [ServerInfo] Shop loaded successfully
+14:28:06 [ServerInfo] Skill loaded successfully
+14:28:06 [ServerInfo] Util loaded successfully
+14:28:06 [ReadBotInfo] BotSystem loaded successfully
+14:28:06 [MonsterSetBase] Incorrect Monster Position: (Monster: 292, Map: 31, X: 48, Y: 219)
+14:28:06 [MonsterSetBase] Incorrect Monster Position: (Monster: 294, Map: 31, X: 14, Y: 42)
+14:28:06 [ServerInfo] Custom Attack offline restored successfully
+14:28:06 [ServerInfo] Custom Store offline restored successfully
+14:28:07 [CastleSiege] CCastleSiege::DataRequest() - REQUEST DATA FIRST
+14:28:07 [ Crywolf ][ ApplyDBInfo] OccupationState : 0
+14:28:07 [CastleSiege] CCastleSiege::LoadData() - Siege Start Date (2018-5-6)
+14:28:07 [CastleSiege] CCastleSiege::LoadData() - Siege Date (7-0-0)
+14:28:07 [CastleSiege] CCastleSiege::LoadData() - Siege End Date (2018-5-13(0:0:0))
+14:28:07 [CastleSiege] CCastleSiege::Init() - START
+14:28:07 [CastleSiege] CCastleSiege::Init() - CheckSync() == FALSE
+14:28:08 [ CRYWOLF ] SYNC Occupation: 0, State: 0
+14:34:25 [ServerInfo] CashShop loaded successfully
+14:34:25 [ServerInfo] ChaosMix loaded successfully
+14:34:25 [ServerInfo] Character loaded successfully
+14:34:25 [ServerInfo] Custom loaded successfully
+14:34:25 [ServerInfo] Command loaded successfully
+14:34:25 [ServerInfo] Common loaded successfully
+14:34:25 [ServerInfo] Effect loaded successfully
+14:34:25 [ Crywolf ] State (0) -> NONE
+14:34:25 [ Crywolf ] SetState - StateInfo : Occupation/0, State/0
+14:34:25 [ServerInfo] Event loaded successfully
+14:34:25 [ServerInfo] EventItemBag loaded successfully
+14:34:25 [ServerInfo] Hack loaded successfully
+14:34:25 [ServerInfo] Item loaded successfully
+14:34:25 [ServerInfo] Message loaded successfully
+14:34:25 [ServerInfo] Map loaded successfully
+14:34:25 [ServerInfo] Terrain loaded successfully
+14:34:25 [ServerInfo] Monster loaded successfully
+14:34:25 [ServerInfo] Move loaded successfully
+14:34:25 [ServerInfo] Quest loaded successfully
+14:34:25 [ServerInfo] Shop loaded successfully
+14:34:25 [ServerInfo] Skill loaded successfully
+14:34:25 [ServerInfo] Util loaded successfully
+14:34:25 [ReadBotInfo] BotSystem loaded successfully
+14:34:25 [MonsterSetBase] Incorrect Monster Position: (Monster: 294, Map: 31, X: 12, Y: 44)
+14:34:25 [ServerInfo] Custom Attack offline restored successfully
+14:34:25 [ServerInfo] Custom Store offline restored successfully
+14:34:26 [CastleSiege] CCastleSiege::DataRequest() - REQUEST DATA FIRST
+14:34:26 [ Crywolf ][ ApplyDBInfo] OccupationState : 0
+14:34:26 [CastleSiege] CCastleSiege::LoadData() - Siege Start Date (2018-5-6)
+14:34:26 [CastleSiege] CCastleSiege::LoadData() - Siege Date (7-0-0)
+14:34:26 [CastleSiege] CCastleSiege::LoadData() - Siege End Date (2018-5-13(0:0:0))
+14:34:26 [CastleSiege] CCastleSiege::Init() - START
+14:34:26 [CastleSiege] CCastleSiege::Init() - CheckSync() == FALSE
+14:34:27 [ CRYWOLF ] SYNC Occupation: 0, State: 0

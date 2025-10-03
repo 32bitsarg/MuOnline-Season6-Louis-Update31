@@ -1,0 +1,29 @@
+14:24:39 [EVENT LOG] Start
+14:28:05 [EVENT LOG] Start
+14:34:22 [EVENT LOG] Start
+14:36:01 [OnlineLoterry] No Winner
+14:49:25 [ MarlonMove ] Map: 0, X: 137 Y: 87
+14:50:00 [Invasion Manager] Index(7) Boss Position (Map: 2 X: 162 Y: 15)
+15:04:26 [ MarlonMove ] Map: 7, X: 17 Y: 25
+15:10:00 [CustomQuiz] Start
+15:13:00 [CustomQuiz] Finish
+15:19:27 [ MarlonMove ] Map: 2, X: 198 Y: 47
+15:34:28 [ MarlonMove ] Map: 0, X: 137 Y: 87
+15:36:01 [OnlineLoterry] No Winner
+15:49:30 [ MarlonMove ] Map: 2, X: 198 Y: 47
+16:04:31 [ MarlonMove ] Map: 3, X: 169 Y: 89
+16:05:00 [Invasion Manager] Index(0) Boss Position (Map: 0 X: 139 Y: 200)
+16:10:00 [CustomQuiz] Start
+16:13:00 [CustomQuiz] Finish
+16:19:32 [ MarlonMove ] Map: 2, X: 198 Y: 47
+16:25:00 [Invasion Manager] Index(2) Boss Position (Map: 37 X: 84 Y: 68)
+16:36:01 [OnlineLoterry] Add Member (KmmR)
+16:36:01 [OnlineLoterry] Winner (KmmR)
+16:50:00 [Invasion Manager] Index(3) Boss Position (Map: 0 X: 162 Y: 49)
+17:00:00 [Invasion Manager] Index(8) Boss Position (Map: 56 X: 55 Y: 110)
+17:36:01 [OnlineLoterry] Add Member (LouisSM)
+17:36:01 [OnlineLoterry] Winner (LouisSM)
+18:02:37 [EVENT LOG] Start
+18:03:10 [EVENT LOG] Start
+18:03:24 [EVENT LOG] Start
+18:24:54 [ MarlonMove ] Map: 0, X: 137 Y: 87

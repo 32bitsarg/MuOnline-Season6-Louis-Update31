@@ -1,0 +1,1 @@
+alter table dbo.character alter column EffectList varbinary(416);

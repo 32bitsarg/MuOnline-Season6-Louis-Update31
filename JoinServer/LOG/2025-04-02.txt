@@ -1,0 +1,18 @@
+22:34:40 Could not connect to database
+22:36:12 [SocketManager] Server started at port [55970]
+22:36:18 [ServerManager][0] AddServer (127.0.0.1)
+22:36:18 [ServerManager][0] ServerInfo (MuEMU) (55901) (0)
+22:36:23 EXEC WZ_CONNECT_MEMB 'louismk','MuEMU','192.168.0.104'
+22:36:23 [QueryManager] State (42000), Diagnostic: [Microsoft][SQL Server Native Client 10.0][SQL Server]Procedure or function 'WZ_CONNECT_MEMB' expects parameter '@HardwareID', which was not supplied.
+22:36:30 [ServerManager][0] DelServer (127.0.0.1)
+22:37:43 [SocketManager] Server started at port [55970]
+22:37:48 [ServerManager][0] AddServer (127.0.0.1)
+22:37:48 [ServerManager][0] ServerInfo (MuEMU) (55901) (0)
+22:37:59 EXEC WZ_CONNECT_MEMB 'louismk','MuEMU','192.168.0.104'
+22:37:59 [QueryManager] State (42000), Diagnostic: [Microsoft][SQL Server Native Client 10.0][SQL Server]Procedure or function 'WZ_CONNECT_MEMB' expects parameter '@HardwareID', which was not supplied.
+22:38:22 [ServerManager][0] DelServer (127.0.0.1)
+22:41:27 [ServerManager][0] AddServer (127.0.0.1)
+22:41:27 [ServerManager][0] ServerInfo (MuEMU) (55901) (0)
+22:41:37 EXEC WZ_CONNECT_MEMB 'louismk','MuEMU','192.168.0.104'
+22:41:37 [QueryManager] State (42000), Diagnostic: [Microsoft][SQL Server Native Client 10.0][SQL Server]Procedure or function 'WZ_CONNECT_MEMB' expects parameter '@HardwareID', which was not supplied.
+22:42:27 [ServerManager][0] DelServer (127.0.0.1)

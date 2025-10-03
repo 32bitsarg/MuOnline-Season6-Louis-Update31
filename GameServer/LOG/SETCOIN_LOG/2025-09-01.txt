@@ -1,0 +1,8 @@
+14:24:39 [SETCOIN LOG] Start
+14:28:05 [SETCOIN LOG] Start
+14:34:22 [SETCOIN LOG] Start
+16:36:01 [louismk][KmmR] WZ_SetCoin(Lottery) Val1: 10, Val2: 0, Val3: 0
+17:36:01 [louismk][LouisSM] WZ_SetCoin(Lottery) Val1: 10, Val2: 0, Val3: 0
+18:02:37 [SETCOIN LOG] Start
+18:03:10 [SETCOIN LOG] Start
+18:03:24 [SETCOIN LOG] Start

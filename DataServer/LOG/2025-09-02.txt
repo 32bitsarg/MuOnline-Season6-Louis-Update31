@@ -1,0 +1,34 @@
+00:15:42 [SocketManager] Server started at port [55960]
+00:15:49 [ServerManager][0] AddServer (127.0.0.1)
+00:15:49 [ServerManager][0] ServerInfo (MuEMU) (55901) (0)
+00:15:51 [ServerManager][1] AddServer (127.0.0.1)
+00:15:51 [ServerManager][1] ServerInfo (MuEMU_CS) (55919) (19)
+00:25:00 [SocketManager] Server started at port [55960]
+00:25:01 [ServerManager][0] AddServer (127.0.0.1)
+00:25:01 [ServerManager][0] ServerInfo (MuEMU) (55901) (0)
+00:25:02 [ServerManager][1] AddServer (127.0.0.1)
+00:25:02 [ServerManager][1] ServerInfo (MuEMU_CS) (55919) (19)
+02:27:16 SELECT Name FROM OptionData WHERE Name='LuisADM'
+02:27:16 [QueryManager] State (01000), Diagnostic: [Microsoft][ODBC SQL Server Driver][Shared Memory]ConnectionWrite (WrapperWrite()).
+02:27:16 [QueryManager] State (08S01), Diagnostic: [Microsoft][ODBC SQL Server Driver][Shared Memory]Error general de red. Consulte la documentación de la red.
+02:27:17 INSERT INTO OptionData (Name,SkillKey,GameOption,Qkey,Wkey,Ekey,ChatWindow,Rkey,QWERLevel) VALUES ('LuisADM',?,21,255,255,255,26,255,0)
+02:27:17 [QueryManager] State (23000), Diagnostic: [Microsoft][ODBC SQL Server Driver][SQL Server]Violation of PRIMARY KEY constraint 'PK_OptionData'. Cannot insert duplicate key in object 'dbo.OptionData'. The duplicate key value is (LuisADM).
+02:27:17 [QueryManager] State (01000), Diagnostic: [Microsoft][ODBC SQL Server Driver][SQL Server]The statement has been terminated.
+02:51:04 [SocketManager] Server started at port [55960]
+02:51:10 [ServerManager][0] AddServer (127.0.0.1)
+02:51:10 [ServerManager][0] ServerInfo (MuEMU) (55901) (0)
+02:51:11 [ServerManager][1] AddServer (127.0.0.1)
+02:51:12 [ServerManager][1] ServerInfo (MuEMU_CS) (55919) (19)
+09:36:08 [SocketManager] Server started at port [55960]
+09:36:15 [ServerManager][0] AddServer (127.0.0.1)
+09:36:15 [ServerManager][0] ServerInfo (MuEMU) (55901) (0)
+09:36:17 [ServerManager][1] AddServer (127.0.0.1)
+09:36:17 [ServerManager][1] ServerInfo (MuEMU_CS) (55919) (19)
+10:37:15 [ServerManager][0] DelServer (127.0.0.1)
+10:37:35 [ServerManager][0] AddServer (127.0.0.1)
+10:37:35 [ServerManager][0] ServerInfo (MuEMU) (55901) (0)
+19:46:50 [SocketManager] Server started at port [55960]
+19:46:57 [ServerManager][0] AddServer (127.0.0.1)
+19:46:57 [ServerManager][0] ServerInfo (MuEMU) (55901) (0)
+19:46:59 [ServerManager][1] AddServer (127.0.0.1)
+19:46:59 [ServerManager][1] ServerInfo (MuEMU_CS) (55919) (19)

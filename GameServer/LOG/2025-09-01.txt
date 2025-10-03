@@ -1,0 +1,286 @@
+14:24:39 Could not start GameServer
+14:28:05 Could not start GameServer
+14:34:22 [ServerInfo] CashShop loaded successfully
+14:34:22 [ServerInfo] ChaosMix loaded successfully
+14:34:23 [ServerInfo] Character loaded successfully
+14:34:23 [ServerInfo] Custom loaded successfully
+14:34:23 [ServerInfo] Command loaded successfully
+14:34:23 [ServerInfo] Common loaded successfully
+14:34:23 [ServerInfo] Effect loaded successfully
+14:34:23 [ServerInfo] Event loaded successfully
+14:34:23 [ServerInfo] EventItemBag loaded successfully
+14:34:23 [ServerInfo] Hack loaded successfully
+14:34:23 [ServerInfo] Item loaded successfully
+14:34:23 [ServerInfo] Message loaded successfully
+14:34:23 [ServerInfo] Map loaded successfully
+14:34:23 [ServerInfo] Terrain loaded successfully
+14:34:23 [ServerInfo] Monster loaded successfully
+14:34:23 [ServerInfo] Move loaded successfully
+14:34:23 [ServerInfo] Quest loaded successfully
+14:34:23 [ServerInfo] Shop loaded successfully
+14:34:23 [ServerInfo] Skill loaded successfully
+14:34:23 [ServerInfo] Util loaded successfully
+14:34:23 [ReadBotInfo] BotSystem loaded successfully
+14:34:23 [MonsterSetBase] Incorrect Monster Position: (Monster: 20, Map: 2, X: 183, Y: 167)
+14:34:23 [MonsterSetBase] Incorrect Monster Position: (Monster: 20, Map: 2, X: 240, Y: 205)
+14:34:23 [MonsterSetBase] Incorrect Monster Position: (Monster: 52, Map: 7, X: 163, Y: 136)
+14:34:23 [MonsterSetBase] Incorrect Monster Position: (Monster: 47, Map: 7, X: 216, Y: 45)
+14:34:23 [MonsterSetBase] Incorrect Monster Position: (Monster: 305, Map: 33, X: 81, Y: 123)
+14:34:23 [MonsterSetBase] Incorrect Monster Position: (Monster: 194, Map: 27, X: 92, Y: 4)
+14:34:24 [ServerInfo] Custom Attack offline restored successfully
+14:34:24 [ServerInfo] Custom Store offline restored successfully
+14:34:27 [ CRYWOLF ] SYNC Occupation: 0, State: 0
+15:09:35 [Obj][11000] AddClient (192.168.1.70)
+15:09:38 [Obj][11000] AddAccount (louismk)
+15:10:10 [Obj][11000] LogOutCharacter (SUMM)
+15:10:17 [Obj][11000] LogOutCharacter (SUMM)
+15:10:18 [Obj][11000] LogInCharacter (LouisSM)
+15:10:49 [Obj][11000] LogOutCharacter (LouisSM)
+15:10:51 [Obj][11000] LogInCharacter (LuisADM)
+15:11:08 [Obj][11000] LogOutCharacter (LuisADM)
+15:11:11 [Obj][11000] LogInCharacter (LuisADM)
+15:24:27 [ServerInfo] Common loaded successfully
+15:27:43 [ServerInfo] Common loaded successfully
+15:30:22 [ServerInfo] Common loaded successfully
+15:34:02 [Obj][11000] LogOutCharacter (LuisADM)
+15:34:04 [Obj][11000] LogInCharacter (KmmR)
+15:35:15 [ServerInfo] Common loaded successfully
+15:37:01 [ServerInfo] Common loaded successfully
+16:07:07 [ServerInfo] Common loaded successfully
+16:14:37 [ServerInfo] Common loaded successfully
+16:15:05 [Obj][11000] LogOutCharacter (KmmR)
+16:15:08 [Obj][11000] LogInCharacter (LouisSM)
+16:20:22 [ServerInfo] Common loaded successfully
+16:27:28 [ServerInfo] Common loaded successfully
+16:33:11 [ServerInfo] CashShop loaded successfully
+16:33:11 [ServerInfo] ChaosMix loaded successfully
+16:33:11 [ServerInfo] Character loaded successfully
+16:33:11 [ServerInfo] Command loaded successfully
+16:33:11 [ServerInfo] Common loaded successfully
+16:33:11 [ServerInfo] Custom loaded successfully
+16:33:11 [ServerInfo] Effect loaded successfully
+16:33:11 [ServerInfo] Event loaded successfully
+16:33:11 [ServerInfo] EventItemBag loaded successfully
+16:33:11 [ServerInfo] Hack loaded successfully
+16:33:11 [ServerInfo] Message loaded successfully
+16:33:11 [ServerInfo] Map loaded successfully
+16:33:11 [ServerInfo] Message loaded successfully
+16:33:11 [ServerInfo] Monster loaded successfully
+16:33:11 [ServerInfo] Move loaded successfully
+16:33:11 [ServerInfo] Quest loaded successfully
+16:33:11 [ServerInfo] Shop loaded successfully
+16:33:11 [ServerInfo] Skill loaded successfully
+16:33:11 [ServerInfo] Util loaded successfully
+16:33:11 [ReadBotInfo] BotSystem loaded successfully
+16:33:22 [Obj][11000] LogOutCharacter (LouisSM)
+16:33:22 [Obj][11000] DelAccount (louismk)
+16:33:22 [Obj][11000] DelClient (192.168.1.70)
+16:33:24 [Obj][11001] AddClient (192.168.1.70)
+16:33:26 [Obj][11001] AddAccount (louismk)
+16:33:27 [Obj][11001] LogInCharacter (KmmR)
+16:48:31 [ServerInfo] CashShop loaded successfully
+16:48:31 [ServerInfo] ChaosMix loaded successfully
+16:48:31 [ServerInfo] Character loaded successfully
+16:48:31 [ServerInfo] Command loaded successfully
+16:48:31 [ServerInfo] Common loaded successfully
+16:48:31 [ServerInfo] Custom loaded successfully
+16:48:31 [ServerInfo] Effect loaded successfully
+16:48:31 [ServerInfo] Event loaded successfully
+16:48:31 [ServerInfo] EventItemBag loaded successfully
+16:48:31 [ServerInfo] Hack loaded successfully
+16:48:31 [ServerInfo] Message loaded successfully
+16:48:31 [ServerInfo] Map loaded successfully
+16:48:31 [ServerInfo] Message loaded successfully
+16:48:31 [ServerInfo] Monster loaded successfully
+16:48:31 [ServerInfo] Move loaded successfully
+16:48:31 [ServerInfo] Quest loaded successfully
+16:48:31 [ServerInfo] Shop loaded successfully
+16:48:31 [ServerInfo] Skill loaded successfully
+16:48:31 [ServerInfo] Util loaded successfully
+16:48:31 [ReadBotInfo] BotSystem loaded successfully
+16:48:47 [Obj][11001] LogOutCharacter (KmmR)
+16:48:49 [Obj][11001] LogInCharacter (KmmR)
+17:16:02 [Obj][11001] LogOutCharacter (KmmR)
+17:16:04 [Obj][11001] LogInCharacter (LuisADM)
+17:17:34 [ServerInfo] CashShop loaded successfully
+17:17:34 [ServerInfo] ChaosMix loaded successfully
+17:17:34 [ServerInfo] Character loaded successfully
+17:17:34 [ServerInfo] Command loaded successfully
+17:17:34 [ServerInfo] Common loaded successfully
+17:17:34 [ServerInfo] Custom loaded successfully
+17:17:34 [ServerInfo] Effect loaded successfully
+17:17:34 [ServerInfo] Event loaded successfully
+17:17:34 [ServerInfo] EventItemBag loaded successfully
+17:17:34 [ServerInfo] Hack loaded successfully
+17:17:34 [ServerInfo] Message loaded successfully
+17:17:34 [ServerInfo] Map loaded successfully
+17:17:34 [ServerInfo] Message loaded successfully
+17:17:34 [ServerInfo] Monster loaded successfully
+17:17:34 [ServerInfo] Move loaded successfully
+17:17:34 [ServerInfo] Quest loaded successfully
+17:17:34 [ServerInfo] Shop loaded successfully
+17:17:34 [ServerInfo] Skill loaded successfully
+17:17:34 [ServerInfo] Util loaded successfully
+17:17:34 [ReadBotInfo] BotSystem loaded successfully
+17:17:56 [Obj][11001] LogOutCharacter (LuisADM)
+17:17:58 [Obj][11001] LogInCharacter (LuisADM)
+17:18:33 [Obj][11001] LogOutCharacter (LuisADM)
+17:18:40 [Obj][11001] LogOutCharacter (SUMM)
+17:18:44 [Obj][11001] LogInCharacter (LouisSM)
+17:43:04 [Obj][11001] LogOutCharacter (LouisSM)
+17:43:19 [Obj][11001] LogInCharacter (KmmR)
+17:56:09 [ServerInfo] CashShop loaded successfully
+17:56:09 [ServerInfo] ChaosMix loaded successfully
+17:56:09 [ServerInfo] Character loaded successfully
+17:56:09 [ServerInfo] Command loaded successfully
+17:56:09 [ServerInfo] Common loaded successfully
+17:56:09 [ServerInfo] Custom loaded successfully
+17:56:09 [ServerInfo] Effect loaded successfully
+17:56:09 [ServerInfo] Event loaded successfully
+17:56:09 [ServerInfo] EventItemBag loaded successfully
+17:56:09 [ServerInfo] Hack loaded successfully
+17:56:09 [ServerInfo] Message loaded successfully
+17:56:09 [ServerInfo] Map loaded successfully
+17:56:09 [ServerInfo] Message loaded successfully
+17:56:09 [ServerInfo] Monster loaded successfully
+17:56:09 [ServerInfo] Move loaded successfully
+17:56:09 [ServerInfo] Quest loaded successfully
+17:56:09 [ServerInfo] Shop loaded successfully
+17:56:10 [ServerInfo] Skill loaded successfully
+17:56:10 [ServerInfo] Util loaded successfully
+17:56:10 [ReadBotInfo] BotSystem loaded successfully
+18:01:17 [ServerInfo] Monster loaded successfully
+18:01:17 [MonsterSetBase] Incorrect Monster Position: (Monster: 8, Map: 1, X: 51, Y: 125)
+18:01:17 [MonsterSetBase] Incorrect Monster Position: (Monster: 20, Map: 2, X: 239, Y: 207)
+18:01:17 [MonsterSetBase] Incorrect Monster Position: (Monster: 47, Map: 7, X: 216, Y: 45)
+18:02:37 [ServerInfo] CashShop loaded successfully
+18:02:37 [ServerInfo] ChaosMix loaded successfully
+18:02:37 [ServerInfo] Character loaded successfully
+18:02:37 [ServerInfo] Custom loaded successfully
+18:02:37 [ServerInfo] Command loaded successfully
+18:02:37 [ServerInfo] Common loaded successfully
+18:02:37 [ServerInfo] Effect loaded successfully
+18:02:37 [ServerInfo] Event loaded successfully
+18:02:37 [ServerInfo] EventItemBag loaded successfully
+18:02:37 [ServerInfo] Hack loaded successfully
+18:02:37 [ServerInfo] Item loaded successfully
+18:02:37 [ServerInfo] Message loaded successfully
+18:02:37 [ServerInfo] Map loaded successfully
+18:02:37 [ServerInfo] Terrain loaded successfully
+18:02:38 [ServerInfo] Monster loaded successfully
+18:02:38 [ServerInfo] Move loaded successfully
+18:02:38 [ServerInfo] Quest loaded successfully
+18:02:38 [ServerInfo] Shop loaded successfully
+18:02:38 [ServerInfo] Skill loaded successfully
+18:02:38 [ServerInfo] Util loaded successfully
+18:02:38 [ReadBotInfo] BotSystem loaded successfully
+18:02:38 [MonsterSetBase] Incorrect Monster Position: (Monster: 8, Map: 1, X: 50, Y: 124)
+18:02:38 [MonsterSetBase] Incorrect Monster Position: (Monster: 20, Map: 2, X: 183, Y: 168)
+18:02:38 [MonsterSetBase] Incorrect Monster Position: (Monster: 20, Map: 2, X: 241, Y: 207)
+18:02:38 [MonsterSetBase] Incorrect Monster Position: (Monster: 40, Map: 4, X: 47, Y: 213)
+18:02:38 [MonsterSetBase] Incorrect Monster Position: (Monster: 47, Map: 7, X: 216, Y: 45)
+18:02:50 [Obj][11000] AddClient (192.168.1.70)
+18:03:10 [ServerInfo] CashShop loaded successfully
+18:03:10 [ServerInfo] ChaosMix loaded successfully
+18:03:10 [ServerInfo] Character loaded successfully
+18:03:10 [ServerInfo] Custom loaded successfully
+18:03:10 [ServerInfo] Command loaded successfully
+18:03:10 [ServerInfo] Common loaded successfully
+18:03:10 [ServerInfo] Effect loaded successfully
+18:03:10 [ServerInfo] Event loaded successfully
+18:03:10 [ServerInfo] EventItemBag loaded successfully
+18:03:10 [ServerInfo] Hack loaded successfully
+18:03:10 [ServerInfo] Item loaded successfully
+18:03:10 [ServerInfo] Message loaded successfully
+18:03:10 [ServerInfo] Map loaded successfully
+18:03:10 [ServerInfo] Terrain loaded successfully
+18:03:10 [ServerInfo] Monster loaded successfully
+18:03:10 [ServerInfo] Move loaded successfully
+18:03:10 [ServerInfo] Quest loaded successfully
+18:03:10 [ServerInfo] Shop loaded successfully
+18:03:10 [ServerInfo] Skill loaded successfully
+18:03:10 [ServerInfo] Util loaded successfully
+18:03:10 [ReadBotInfo] BotSystem loaded successfully
+18:03:10 [MonsterSetBase] Incorrect Monster Position: (Monster: 8, Map: 1, X: 48, Y: 125)
+18:03:10 [MonsterSetBase] Incorrect Monster Position: (Monster: 13, Map: 1, X: 116, Y: 18)
+18:03:10 [MonsterSetBase] Incorrect Monster Position: (Monster: 20, Map: 2, X: 242, Y: 207)
+18:03:11 [MonsterSetBase] Incorrect Monster Position: (Monster: 39, Map: 4, X: 201, Y: 244)
+18:03:11 [MonsterSetBase] Incorrect Monster Position: (Monster: 40, Map: 4, X: 16, Y: 117)
+18:03:11 [MonsterSetBase] Incorrect Monster Position: (Monster: 52, Map: 7, X: 164, Y: 136)
+18:03:24 [ServerInfo] CashShop loaded successfully
+18:03:24 [ServerInfo] ChaosMix loaded successfully
+18:03:24 [ServerInfo] Character loaded successfully
+18:03:24 [ServerInfo] Custom loaded successfully
+18:03:24 [ServerInfo] Command loaded successfully
+18:03:24 [ServerInfo] Common loaded successfully
+18:03:24 [ServerInfo] Effect loaded successfully
+18:03:24 [ServerInfo] Event loaded successfully
+18:03:24 [ServerInfo] EventItemBag loaded successfully
+18:03:24 [ServerInfo] Hack loaded successfully
+18:03:24 [ServerInfo] Item loaded successfully
+18:03:24 [ServerInfo] Message loaded successfully
+18:03:24 [ServerInfo] Map loaded successfully
+18:03:24 [ServerInfo] Terrain loaded successfully
+18:03:24 [ServerInfo] Monster loaded successfully
+18:03:24 [ServerInfo] Move loaded successfully
+18:03:24 [ServerInfo] Quest loaded successfully
+18:03:24 [ServerInfo] Shop loaded successfully
+18:03:24 [ServerInfo] Skill loaded successfully
+18:03:24 [ServerInfo] Util loaded successfully
+18:03:24 [ReadBotInfo] BotSystem loaded successfully
+18:03:24 [MonsterSetBase] Incorrect Monster Position: (Monster: 13, Map: 1, X: 113, Y: 18)
+18:03:24 [MonsterSetBase] Incorrect Monster Position: (Monster: 39, Map: 4, X: 199, Y: 243)
+18:03:24 [MonsterSetBase] Incorrect Monster Position: (Monster: 40, Map: 4, X: 46, Y: 213)
+18:03:24 [MonsterSetBase] Incorrect Monster Position: (Monster: 40, Map: 4, X: 25, Y: 7)
+18:03:24 [MonsterSetBase] Incorrect Monster Position: (Monster: 52, Map: 7, X: 162, Y: 136)
+18:03:24 [MonsterSetBase] Incorrect Monster Position: (Monster: 353, Map: 37, X: 229, Y: 95)
+18:03:25 [MonsterSetBase] Incorrect Monster Position: (Monster: 186, Map: 26, X: 91, Y: 4)
+18:03:25 [MonsterSetBase] Incorrect Monster Position: (Monster: 193, Map: 27, X: 61, Y: 7)
+18:03:25 [MonsterSetBase] Incorrect Monster Position: (Monster: 263, Map: 28, X: 60, Y: 7)
+18:03:25 [MonsterSetBase] Incorrect Monster Position: (Monster: 331, Map: 36, X: 62, Y: 7)
+18:03:25 [ServerInfo] Custom Store offline restored successfully
+18:03:25 [ CRYWOLF ] SYNC Occupation: 0, State: 0
+18:03:34 [Obj][11000] AddClient (192.168.1.70)
+18:03:44 [Obj][11000] AddAccount (louismk)
+18:03:45 [Obj][11000] LogInCharacter (KmmR)
+18:09:01 [ServerInfo] Monster loaded successfully
+18:09:01 [MonsterSetBase] Incorrect Monster Position: (Monster: 8, Map: 1, X: 50, Y: 124)
+18:09:01 [MonsterSetBase] Incorrect Monster Position: (Monster: 16, Map: 1, X: 244, Y: 7)
+18:09:01 [MonsterSetBase] Incorrect Monster Position: (Monster: 25, Map: 2, X: 92, Y: 205)
+18:09:01 [MonsterSetBase] Incorrect Monster Position: (Monster: 20, Map: 2, X: 238, Y: 207)
+18:09:01 [MonsterSetBase] Incorrect Monster Position: (Monster: 40, Map: 4, X: 17, Y: 117)
+18:09:01 [MonsterSetBase] Incorrect Monster Position: (Monster: 305, Map: 33, X: 81, Y: 119)
+18:09:01 [MonsterSetBase] Incorrect Monster Position: (Monster: 308, Map: 33, X: 157, Y: 8)
+18:09:01 [MonsterSetBase] Incorrect Monster Position: (Monster: 148, Map: 24, X: 69, Y: 7)
+18:09:01 [MonsterSetBase] Incorrect Monster Position: (Monster: 178, Map: 25, X: 90, Y: 4)
+18:09:01 [MonsterSetBase] Incorrect Monster Position: (Monster: 332, Map: 36, X: 67, Y: 7)
+18:09:53 [ServerInfo] Monster loaded successfully
+18:09:54 [MonsterSetBase] Incorrect Monster Position: (Monster: 20, Map: 2, X: 182, Y: 166)
+18:09:54 [MonsterSetBase] Incorrect Monster Position: (Monster: 20, Map: 2, X: 238, Y: 207)
+18:09:54 [MonsterSetBase] Incorrect Monster Position: (Monster: 39, Map: 4, X: 199, Y: 243)
+18:09:54 [MonsterSetBase] Incorrect Monster Position: (Monster: 52, Map: 7, X: 163, Y: 136)
+18:09:54 [MonsterSetBase] Incorrect Monster Position: (Monster: 358, Map: 38, X: 117, Y: 124)
+18:09:54 [MonsterSetBase] Incorrect Monster Position: (Monster: 148, Map: 24, X: 68, Y: 7)
+18:09:54 [MonsterSetBase] Incorrect Monster Position: (Monster: 185, Map: 26, X: 61, Y: 7)
+18:09:54 [MonsterSetBase] Incorrect Monster Position: (Monster: 194, Map: 27, X: 94, Y: 4)
+18:09:54 [MonsterSetBase] Incorrect Monster Position: (Monster: 331, Map: 36, X: 59, Y: 7)
+18:33:28 [ServerInfo] Monster loaded successfully
+18:33:28 [MonsterSetBase] Incorrect Monster Position: (Monster: 8, Map: 1, X: 51, Y: 125)
+18:33:28 [MonsterSetBase] Incorrect Monster Position: (Monster: 11, Map: 1, X: 238, Y: 5)
+18:33:28 [MonsterSetBase] Incorrect Monster Position: (Monster: 15, Map: 1, X: 188, Y: 143)
+18:33:28 [MonsterSetBase] Incorrect Monster Position: (Monster: 20, Map: 2, X: 238, Y: 206)
+18:33:28 [MonsterSetBase] Incorrect Monster Position: (Monster: 52, Map: 7, X: 165, Y: 136)
+18:33:28 [MonsterSetBase] Incorrect Monster Position: (Monster: 47, Map: 7, X: 219, Y: 47)
+18:33:28 [MonsterSetBase] Incorrect Monster Position: (Monster: 308, Map: 33, X: 156, Y: 8)
+18:33:28 [MonsterSetBase] Incorrect Monster Position: (Monster: 353, Map: 37, X: 229, Y: 95)
+18:33:28 [MonsterSetBase] Incorrect Monster Position: (Monster: 178, Map: 25, X: 68, Y: 7)
+18:33:28 [MonsterSetBase] Incorrect Monster Position: (Monster: 178, Map: 25, X: 92, Y: 4)
+18:33:28 [MonsterSetBase] Incorrect Monster Position: (Monster: 185, Map: 26, X: 58, Y: 7)
+18:33:28 [MonsterSetBase] Incorrect Monster Position: (Monster: 186, Map: 26, X: 92, Y: 4)
+18:33:28 [MonsterSetBase] Incorrect Monster Position: (Monster: 194, Map: 27, X: 94, Y: 4)
+18:33:28 [MonsterSetBase] Incorrect Monster Position: (Monster: 263, Map: 28, X: 59, Y: 7)
+18:33:28 [MonsterSetBase] Incorrect Monster Position: (Monster: 272, Map: 29, X: 67, Y: 7)
+18:33:28 [MonsterSetBase] Incorrect Monster Position: (Monster: 272, Map: 29, X: 94, Y: 4)
+18:34:18 [Obj][11000] LogOutCharacter (KmmR)
+18:34:18 [Obj][11000] DelAccount (louismk)
+18:34:18 [Obj][11000] DelClient (192.168.1.70)

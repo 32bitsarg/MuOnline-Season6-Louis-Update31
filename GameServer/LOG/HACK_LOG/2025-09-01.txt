@@ -1,0 +1,7 @@
+14:24:39 [HACK LOG] Start
+14:28:05 [HACK LOG] Start
+14:34:22 [HACK LOG] Start
+17:16:02 [AntiDupe] [louismk][KmmR] Detected - ItemIndex: 6674, ItemSerial: FFFFFE45
+18:02:37 [HACK LOG] Start
+18:03:10 [HACK LOG] Start
+18:03:24 [HACK LOG] Start

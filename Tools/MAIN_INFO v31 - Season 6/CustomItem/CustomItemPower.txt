@@ -1,0 +1,5 @@
+//*****************************
+//**	Credits: ElfCheat
+//*****************************
+//ItemMinIndex   ItemMaxIndex	DamageMin	DamageMax	Defense		MagicDefense		MagicPower
+end
